@@ -5,4 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Ali-Jauhar/Leetcode-Problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Ali-Jauhar/Leetcode-Problems/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Ali-Jauhar/Leetcode-Problems/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
